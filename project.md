@@ -28,5 +28,5 @@ arc-scroll-demo/
 - No JS frameworks — keeps it fast and deployable as a static site on Vercel
 
 ## Links
-- GitHub: TBD
-- Vercel: TBD
+- GitHub: https://github.com/CrazyDave12/arc-scroll-demo
+- Vercel: https://arc-scroll-demo.vercel.app
